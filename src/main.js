@@ -115,13 +115,13 @@ document.querySelector('#app').innerHTML = `
         <p class="current-role">${resume.current}</p>
         <p class="summary">${resume.summary}</p>
         <div class="hero-actions">
-          <a class="btn primary" href="/Dexin-Liu-Resume.pdf" download>下载简历 PDF</a>
+          <a class="btn primary" href="./Dexin-Liu-Resume.pdf" download>下载简历 PDF</a>
           <a class="btn" href="#experience">查看项目经历</a>
         </div>
       </div>
       <aside class="portrait-card">
         <div class="portrait-frame">
-          <img src="/profile.jpg" alt="${resume.nameZh} 个人照片" onerror="this.src='/profile-placeholder.svg'" />
+          <img src="./profile.jpg" alt="${resume.nameZh} 个人照片" onerror="this.src='./profile-placeholder.svg'" />
         </div>
         <div class="portrait-caption">
           <strong>${resume.nameEn}</strong>
